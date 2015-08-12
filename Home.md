@@ -38,7 +38,7 @@ You create an AppiumServer instance and pass your ServerArguments to it:
 
 **Note:** The library searches automatically for Appium on certain directories on your system depending on the operating system. In case you have Appium installed in a custom directory, you need to specify that directory when initializing the server instance. You do that by replacing the previous line with:
 
-`AppiumServer _appiumServer = new AppiumServer(serverArguments, "C:/Appium_Cusotm_Directory");`
+`AppiumServer _appiumServer = new AppiumServer(new File("C:/Appium_Cusotm_Directory"), serverArguments);`
 
 Interacting with the server after that is a piece of cake. You just invoke the AppiumServer instance that you created and do the operation you desire.
 
