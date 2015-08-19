@@ -9,7 +9,7 @@ Since I wrote the topic [Start/Stop Appium Server Programmatically using Java](h
 
 `<artifactId>Appium-Support</artifactId>`
 
-`<version>1.0.2</version>`
+`<version>1.0.4</version>`
 
 `</dependency>`
 
