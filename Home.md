@@ -23,10 +23,6 @@ you create a ServerArguments instance and add all your server arguments to it (A
 
 `serverArguments.setArgument("--address", "127.0.0.1");`
 
-`serverArguments.setArgument("--chromedriver-port", 9516);`
-
-`serverArguments.setArgument("--bootstrap-port", 4725);`
-
 `serverArguments.setArgument("--no-reset", true);`
 
 `serverArguments.setArgument("--local-timezone", true);`
