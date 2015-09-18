@@ -38,7 +38,7 @@ The library searches automatically for Appium on certain directories on your sys
 `AppiumServer _appiumServer = new AppiumServer(new File("C:/Appium_Custom_Directory"), serverArguments);`
 
 ######Note (2):######
-In case you have Appium installed via npm or you have your appium.js & node executable files in custom locations for any reason, you can use the following line:
+In case you have Appium installed via npm or if you want to run custom versions of Appium and NodeJS together, you can use the following line:
 
 `AppiumServer _appiumServer = new AppiumServer(new File("C:/node_Executable_File_Path"), new File("C:/appium_JavaScript_File_Path"), serverArguments);`
 
